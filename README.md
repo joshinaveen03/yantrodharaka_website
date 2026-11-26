@@ -234,3 +234,5 @@ To switch from Local Semantic RAG to Google Gemini Generative AI:
 ## 📜 License
 
 Created for **Yantrodharaka Online Coaching Center & STEM Academy**. All rights reserved.
+#   r o b o . Y a n t r o d h a r a k a 2 0 2 6  
+ 
