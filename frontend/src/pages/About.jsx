@@ -2,7 +2,7 @@ import React, { useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import {
   FaBullseye, FaEye, FaHeart, FaChalkboardTeacher,
-  FaRobot, FaBrain, FaGraduationCap, FaAward,
+  FaRobot, FaBrain, FaGraduationCap,
   FaLaptopCode, FaCogs, FaProjectDiagram, FaLinkedin,
   FaInstagram, FaYoutube, FaEnvelope, FaPhone, FaArrowRight
 } from 'react-icons/fa';
@@ -114,10 +114,6 @@ export default function About() {
                   <span><strong>IIT Delhi (FITT)</strong> AI Immersion</span>
                 </div>
                 <div className="trainer-credential-pill">
-                  <FaAward />
-                  <span><strong>LLF</strong> Tech Trainer</span>
-                </div>
-                <div className="trainer-credential-pill">
                   <FaRobot />
                   <span><strong>Agentic AI</strong> Specialist</span>
                 </div>
@@ -179,7 +175,7 @@ export default function About() {
               <span className="trainer-tagline">Lead Trainer &amp; Mentor</span>
               <h3 className="trainer-name">Naveen Joshi</h3>
               <div className="trainer-role">
-                AI Software Development &amp; Agentic AI Trainer | Learning Links Foundation
+                AI Software Development &amp; Agentic AI Trainer
               </div>
 
               <p className="trainer-bio">

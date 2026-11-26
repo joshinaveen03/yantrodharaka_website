@@ -10,7 +10,8 @@ from app.core.security import hash_password
 from app.core.config import get_settings
 from app.models.models import (
     Base, AdminUser, GalleryItem, Notification, PaymentPackage,
-    PaymentSetting, ContactSetting, MaterialFolder, StudyMaterial, MaterialAccessRequest
+    PaymentSetting, ContactSetting, MaterialFolder, StudyMaterial, MaterialAccessRequest,
+    RAGDocument, RAGChunk
 )
 from datetime import datetime
 
@@ -93,7 +94,7 @@ DEFAULT_GALLERY = [
         "title": "Lead Trainer & Mentor – Naveen Joshi",
         "category": "academy",
         "date_label": "Founding Faculty",
-        "caption": "Naveen Joshi – AI Software Development & Agentic AI Trainer (Learning Links Foundation, FITT IIT Delhi Immersion Trained, 9+ Years Experience).",
+        "caption": "Naveen Joshi – AI Software Development & Agentic AI Trainer (FITT IIT Delhi Immersion Trained, 9+ Years Experience).",
         "image_url": "/gallery/trainer-naveen-joshi.jpg",
         "badge": "Lead Trainer",
         "order": 9,

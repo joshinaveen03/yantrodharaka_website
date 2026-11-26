@@ -1,5 +1,5 @@
 from datetime import datetime
-from typing import Optional
+from typing import Optional, List
 from pydantic import BaseModel, EmailStr
 
 
@@ -431,6 +431,64 @@ class ContactSettingOut(ContactSettingBase):
 
     class Config:
         from_attributes = True
+
+
+# ── RAG (Retrieval-Augmented Generation) Schemas ───────────────────────────────
+class RAGChunkOut(BaseModel):
+    id: str
+    chunk_index: int
+    content: str
+    page_number: Optional[int] = None
+    char_count: int
+
+    class Config:
+        from_attributes = True
+
+
+class RAGDocumentOut(BaseModel):
+    id: str
+    filename: str
+    file_type: Optional[str] = None
+    file_size: int
+    chunk_count: int
+    status: str
+    created_at: datetime
+
+    class Config:
+        from_attributes = True
+
+
+class RAGSource(BaseModel):
+    document_id: str
+    filename: str
+    page_number: Optional[int] = None
+    chunk_index: int
+    excerpt: str
+    score: float
+
+
+class RAGQueryRequest(BaseModel):
+    query: str
+    document_ids: Optional[List[str]] = None
+    top_k: Optional[int] = 5
+
+
+class RAGQueryResponse(BaseModel):
+    query: str
+    answer: str
+    sources: List[RAGSource]
+    model_used: str
+    total_docs_indexed: int
+    total_chunks_indexed: int
+
+
+class RAGStatusResponse(BaseModel):
+    status: str
+    total_documents: int
+    total_chunks: int
+    active_provider: str
+    gemini_configured: bool
+    openai_configured: bool
 
 
 

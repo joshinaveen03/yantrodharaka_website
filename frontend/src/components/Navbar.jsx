@@ -6,6 +6,7 @@ import './Navbar.css';
 
 const links = [
   { to: '/',             label: 'Home' },
+  { to: '/assistant',    label: 'AI Assistant' },
   { to: '/notifications',label: 'Notifications' },
   { to: '/courses',      label: 'Courses' },
   { to: '/materials',    label: 'Materials' },

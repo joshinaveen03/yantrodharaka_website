@@ -105,4 +105,17 @@ export const adminApi = {
   stats: () => api.get('/api/admin/stats'),
 };
 
+export const ragApi = {
+  upload: (formData) => api.post('/api/rag/upload', formData, {
+    headers: { 'Content-Type': 'multipart/form-data' }
+  }),
+  listDocuments: () => api.get('/api/rag/documents'),
+  getDocumentChunks: (id) => api.get(`/api/rag/documents/${id}/chunks`),
+  deleteDocument: (id) => api.delete(`/api/rag/documents/${id}`),
+  clearDocuments: () => api.delete('/api/rag/clear'),
+  query: (data) => api.post('/api/rag/query', data),
+  getStatus: () => api.get('/api/rag/status'),
+};
+
+
 

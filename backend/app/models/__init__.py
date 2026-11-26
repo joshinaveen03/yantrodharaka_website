@@ -2,5 +2,5 @@
 from app.models.models import (
     AdminUser, Notification, Course, StudyMaterial, Event, ContactEnquiry,
     MaterialFolder, MaterialAccessRequest, Payment, GalleryItem, PaymentPackage,
-    PaymentSetting, ContactSetting
+    PaymentSetting, ContactSetting, RAGDocument, RAGChunk
 )

@@ -3,7 +3,7 @@ import { NavLink, Outlet, useNavigate } from 'react-router-dom';
 import {
   FaTachometerAlt, FaBell, FaBook,
   FaFile, FaCalendarAlt, FaEnvelope, FaSignOutAlt,
-  FaBars, FaTimes, FaUser, FaCreditCard, FaImages, FaPhoneAlt
+  FaBars, FaTimes, FaUser, FaCreditCard, FaImages, FaPhoneAlt, FaRobot
 } from 'react-icons/fa';
 import { useAuth } from '../context/AuthContext';
 import logoImg from '../assets/logo.png';
@@ -11,6 +11,7 @@ import './AdminLayout.css';
 
 const NAV = [
   { to: '/admin/dashboard',        icon: FaTachometerAlt, label: 'Dashboard' },
+  { to: '/admin/rag',              icon: FaRobot,         label: 'AI Knowledge / RAG' },
   { to: '/admin/notifications',    icon: FaBell,          label: 'Notifications' },
   { to: '/admin/courses',          icon: FaBook,          label: 'Courses' },
   { to: '/admin/materials',        icon: FaFile,          label: 'Study Materials' },

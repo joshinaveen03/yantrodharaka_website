@@ -18,6 +18,13 @@ class Settings(BaseSettings):
     AWS_REGION: str = "ap-south-1"
     S3_BUCKET_NAME: str = ""
 
+    # ── RAG & AI Settings ──────────────────────────────────────────────────────
+    GEMINI_API_KEY: str = ""
+    OPENAI_API_KEY: str = ""
+    RAG_CHUNK_SIZE: int = 700
+    RAG_CHUNK_OVERLAP: int = 120
+    RAG_TOP_K: int = 5
+
     class Config:
         env_file = ".env"
         extra = "ignore"

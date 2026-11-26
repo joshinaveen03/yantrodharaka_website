@@ -6,6 +6,7 @@ import ProtectedRoute from './components/ProtectedRoute';
 // Public layout
 import Navbar from './components/Navbar';
 import Footer from './components/Footer';
+import ChatBot from './components/ChatBot';
 
 // Public pages
 import Home          from './pages/Home';
@@ -17,6 +18,7 @@ import Gallery       from './pages/Gallery';
 import Payment       from './pages/Payment';
 import About         from './pages/About';
 import Contact       from './pages/Contact';
+import AIAssistant   from './pages/AIAssistant';
 
 // Admin
 import AdminLogin    from './admin/AdminLogin';
@@ -30,6 +32,7 @@ import AdminEnquiries     from './admin/pages/AdminEnquiries';
 import AdminPayments      from './admin/pages/AdminPayments';
 import AdminGallery       from './admin/pages/AdminGallery';
 import AdminContactSettings from './admin/pages/AdminContactSettings';
+import AdminRAG           from './admin/pages/AdminRAG';
 
 // CSS
 import './index.css';
@@ -43,6 +46,7 @@ function PublicLayout({ children }) {
       <Navbar />
       <main>{children}</main>
       <Footer />
+      <ChatBot />
     </>
   );
 }
@@ -54,6 +58,8 @@ export default function App() {
         <Routes>
           {/* Public */}
           <Route path="/"              element={<PublicLayout><Home /></PublicLayout>} />
+          <Route path="/assistant"     element={<PublicLayout><AIAssistant /></PublicLayout>} />
+          <Route path="/chat"          element={<Navigate to="/assistant" replace />} />
           <Route path="/notifications" element={<PublicLayout><Notifications /></PublicLayout>} />
           <Route path="/courses"       element={<PublicLayout><Courses /></PublicLayout>} />
           <Route path="/materials"     element={<PublicLayout><Materials /></PublicLayout>} />
@@ -68,6 +74,7 @@ export default function App() {
           <Route path="/admin/login"   element={<AdminLogin />} />
           <Route path="/admin"         element={<ProtectedRoute><AdminLayout /></ProtectedRoute>}>
             <Route path="dashboard"     element={<AdminDashboard />} />
+            <Route path="rag"           element={<AdminRAG />} />
             <Route path="notifications" element={<AdminNotifications />} />
             <Route path="courses"       element={<AdminCourses />} />
             <Route path="materials"     element={<AdminMaterials />} />

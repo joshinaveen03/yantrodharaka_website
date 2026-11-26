@@ -237,5 +237,34 @@ class ContactSetting(Base):
     updated_at = Column(DateTime, default=datetime.utcnow, onupdate=datetime.utcnow)
 
 
+# ── RAG (Retrieval-Augmented Generation) Models ────────────────────────────────
+class RAGDocument(Base):
+    __tablename__ = "rag_documents"
+
+    id = Column(String(36), primary_key=True, default=gen_uuid)
+    filename = Column(String(500), nullable=False)
+    file_type = Column(String(50), nullable=True)
+    file_size = Column(BigInteger, default=0)
+    chunk_count = Column(Integer, default=0)
+    status = Column(String(50), default="indexed")
+    created_at = Column(DateTime, default=datetime.utcnow)
+
+    chunks = relationship("RAGChunk", back_populates="document", cascade="all, delete-orphan")
+
+
+class RAGChunk(Base):
+    __tablename__ = "rag_chunks"
+
+    id = Column(String(36), primary_key=True, default=gen_uuid)
+    document_id = Column(String(36), ForeignKey("rag_documents.id", ondelete="CASCADE"), nullable=False, index=True)
+    chunk_index = Column(Integer, nullable=False)
+    content = Column(Text, nullable=False)
+    page_number = Column(Integer, nullable=True)
+    char_count = Column(Integer, default=0)
+    created_at = Column(DateTime, default=datetime.utcnow)
+
+    document = relationship("RAGDocument", back_populates="chunks")
+
+
 
 

@@ -6,7 +6,7 @@ from fastapi.responses import FileResponse, JSONResponse
 
 from app.core.config import get_settings
 from app.db_init import init_db
-from app.api import auth, notifications, courses, materials, events, contact, payments, gallery
+from app.api import auth, notifications, courses, materials, events, contact, payments, gallery, rag
 
 settings = get_settings()
 
@@ -53,6 +53,7 @@ app.include_router(events.router)
 app.include_router(contact.router)
 app.include_router(payments.router)
 app.include_router(gallery.router)
+app.include_router(rag.router)
 
 
 # ── File download endpoint (local storage only) ────────────────────────────────
@@ -67,7 +68,7 @@ if settings.STORAGE_BACKEND == "local":
 from fastapi import Depends
 from sqlalchemy.orm import Session
 from app.core.database import get_db
-from app.models.models import Notification, Course, StudyMaterial, Event, ContactEnquiry, Payment, GalleryItem
+from app.models.models import Notification, Course, StudyMaterial, Event, ContactEnquiry, Payment, GalleryItem, RAGDocument
 from app.utils.dependencies import get_current_admin
 
 
@@ -87,6 +88,7 @@ def admin_stats(
         "unread_enquiries": db.query(ContactEnquiry).filter(ContactEnquiry.is_read == False).count(),
         "payments": db.query(Payment).count(),
         "gallery": db.query(GalleryItem).count(),
+        "rag_documents": db.query(RAGDocument).count(),
         "total_revenue": total_rev,
     }
 

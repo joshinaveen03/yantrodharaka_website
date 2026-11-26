@@ -100,7 +100,7 @@ const DEFAULT_GALLERY_ITEMS = [
     category: 'academy',
     categoryLabel: 'Faculty & Mentors',
     date: 'Founding Faculty',
-    description: 'Naveen Joshi – AI Software Development & Agentic AI Trainer (Learning Links Foundation, FITT IIT Delhi Immersion Trained, 9+ Years Experience).',
+    description: 'Naveen Joshi – AI Software Development & Agentic AI Trainer (FITT IIT Delhi Immersion Trained, 9+ Years Experience).',
     src: '/gallery/trainer-naveen-joshi.jpg',
     badge: 'Lead Trainer'
   }

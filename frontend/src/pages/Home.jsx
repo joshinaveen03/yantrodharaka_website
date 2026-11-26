@@ -486,9 +486,6 @@ export default function Home() {
               <div className="home-trainer-cred-pill">
                 <FaGraduationCap /> <span><strong>IIT Delhi (FITT)</strong> Trained</span>
               </div>
-              <div style={{ fontSize: '0.8rem', color: '#cbd5e1' }}>
-                Learning Links Foundation
-              </div>
             </div>
 
             <div className="home-trainer-body">

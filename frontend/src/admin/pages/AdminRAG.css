@@ -1,0 +1,351 @@
+/* ═══════════════════════════════════════════════════════════════════
+   ADMIN RAG & KNOWLEDGE BASE MANAGEMENT STYLES
+   ═══════════════════════════════════════════════════════════════════ */
+
+.admin-rag-page {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.provider-badge {
+  font-size: 0.95rem !important;
+  color: #10b981;
+  font-weight: 700;
+}
+
+.key-active {
+  color: #34d399;
+  font-weight: 600;
+}
+
+.key-missing {
+  color: #fbbf24;
+  font-weight: 600;
+}
+
+/* ── Upload Card & Dropzone ──────────────────────────────────────── */
+.upload-section-card {
+  background: #0f1c33;
+}
+
+.upload-help-text {
+  font-size: 0.88rem;
+  color: #94a3b8;
+  margin-bottom: 16px;
+  line-height: 1.5;
+}
+
+.admin-dropzone {
+  border: 2px dashed rgba(255, 122, 0, 0.4);
+  border-radius: 12px;
+  padding: 36px 20px;
+  text-align: center;
+  background: rgba(255, 122, 0, 0.03);
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.admin-dropzone:hover {
+  border-color: #ff7a00;
+  background: rgba(255, 122, 0, 0.08);
+}
+
+.dropzone-idle {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.dropzone-icon {
+  font-size: 2.5rem;
+  color: #ff7a00;
+  margin-bottom: 6px;
+}
+
+.dropzone-idle h4 {
+  font-size: 1.1rem;
+  color: #f1f5f9;
+  margin: 0;
+}
+
+.dropzone-idle p {
+  color: #94a3b8;
+  font-size: 0.85rem;
+  margin: 0 0 12px;
+}
+
+.dropzone-loading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  color: #ffaa5b;
+}
+
+.dropzone-loading .spinner-icon {
+  font-size: 2rem;
+  animation: spin 1s linear infinite;
+}
+
+/* ── Table Additions ─────────────────────────────────────────────── */
+.doc-table-name {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #f8fafc;
+}
+
+.doc-icon {
+  color: #ff7a00;
+}
+
+.file-type-pill {
+  background: rgba(255, 255, 255, 0.08);
+  padding: 2px 8px;
+  border-radius: 6px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: #cbd5e1;
+}
+
+.chunk-badge {
+  background: rgba(16, 185, 129, 0.15);
+  color: #34d399;
+  border: 1px solid rgba(16, 185, 129, 0.3);
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+
+/* ── Test Sandbox ────────────────────────────────────────────────── */
+.sandbox-card {
+  background: #0f1c33;
+}
+
+.sandbox-form {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.sandbox-input {
+  flex: 1;
+  background: #070e1c;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 8px;
+  padding: 10px 16px;
+  color: #f8fafc;
+  font-size: 0.95rem;
+  outline: none;
+}
+
+.sandbox-input:focus {
+  border-color: #ff7a00;
+}
+
+.sandbox-result-box {
+  background: #08101e;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 10px;
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.sandbox-result-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  padding-bottom: 8px;
+}
+
+.sandbox-model-badge {
+  background: rgba(255, 122, 0, 0.15);
+  color: #ffaa5b;
+  font-size: 0.8rem;
+  font-weight: 700;
+  padding: 3px 8px;
+  border-radius: 6px;
+}
+
+.sandbox-chunks-count {
+  font-size: 0.8rem;
+  color: #94a3b8;
+}
+
+.sandbox-answer-body h4 {
+  margin: 0 0 6px;
+  color: #f1f5f9;
+  font-size: 0.95rem;
+}
+
+.sandbox-answer-body p {
+  color: #cbd5e1;
+  font-size: 0.9rem;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.sandbox-sources-list h4 {
+  margin: 0 0 10px;
+  color: #f1f5f9;
+  font-size: 0.95rem;
+}
+
+.sandbox-source-card {
+  background: #0e192f;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 6px;
+  padding: 10px 14px;
+  margin-bottom: 8px;
+}
+
+.sandbox-source-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 4px;
+  font-size: 0.82rem;
+  color: #f8fafc;
+}
+
+.score-badge {
+  background: rgba(16, 185, 129, 0.2);
+  color: #34d399;
+  font-weight: 700;
+  padding: 1px 6px;
+  border-radius: 4px;
+  font-size: 0.75rem;
+}
+
+.sandbox-source-content {
+  color: #94a3b8;
+  font-size: 0.82rem;
+  font-style: italic;
+  line-height: 1.45;
+}
+
+/* ── Modal for Inspecting Chunks ─────────────────────────────────── */
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.75);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10000;
+  padding: 20px;
+}
+
+.modal-dialog-large {
+  background: #0b1528;
+  border: 1px solid rgba(255, 122, 0, 0.35);
+  border-radius: 16px;
+  width: 900px;
+  max-width: 100%;
+  max-height: 85vh;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.8);
+  overflow: hidden;
+}
+
+.modal-header {
+  padding: 18px 24px;
+  background: #0f1c33;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.modal-title {
+  font-size: 1.2rem;
+  color: #f8fafc;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.modal-title svg {
+  color: #ff7a00;
+}
+
+.modal-sub {
+  font-size: 0.8rem;
+  color: #94a3b8;
+}
+
+.modal-close {
+  background: transparent;
+  border: none;
+  color: #94a3b8;
+  font-size: 1.2rem;
+  cursor: pointer;
+}
+
+.modal-close:hover {
+  color: #ef4444;
+}
+
+.modal-body-scroll {
+  padding: 20px 24px;
+  overflow-y: auto;
+  flex: 1;
+}
+
+.chunks-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.chunk-card {
+  background: #08101e;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 8px;
+  padding: 14px;
+}
+
+.chunk-card-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.chunk-index-badge {
+  background: #ff7a00;
+  color: #ffffff;
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 4px;
+}
+
+.chunk-page-badge {
+  background: rgba(255, 255, 255, 0.1);
+  color: #cbd5e1;
+  font-size: 0.72rem;
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+
+.chunk-length-badge {
+  color: #64748b;
+  font-size: 0.72rem;
+  margin-left: auto;
+}
+
+.chunk-card-text {
+  color: #cbd5e1;
+  font-size: 0.88rem;
+  line-height: 1.55;
+  white-space: pre-wrap;
+}
