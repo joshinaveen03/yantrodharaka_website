@@ -85,7 +85,7 @@ Render reads [render.yaml](file:///d:/Personal/yantrodharaka/render.yaml) from y
 
 1. Log in to your **[Render Dashboard](https://dashboard.render.com)**.
 2. Click the **"New +"** button at the top-right and select **"Blueprint"**.
-3. Connect your GitHub repository: `joshinaveen03/yantrodharaka_website`.
+3. Connect your GitHub repository: `roboyantrodharaka2026-prog/robo.Yantrodharaka2026`.
 4. Render will detect `render.yaml`:
    - **Service Name**: `yantrodharaka`
    - **Runtime**: `Docker`
@@ -108,7 +108,7 @@ https://yantrodharaka.onrender.com
 If you prefer setting up the Web Service manually:
 
 1. In Render Dashboard, click **New +** → **Web Service**.
-2. Connect your GitHub repository: `joshinaveen03/yantrodharaka_website`.
+2. Connect your GitHub repository: `roboyantrodharaka2026-prog/robo.Yantrodharaka2026`.
 3. Fill in the service settings:
    - **Name**: `yantrodharaka` (or your preferred name; this determines your free `*.onrender.com` URL)
    - **Region**: Singapore / Oregon / Frankfurt (select closest to your audience)
